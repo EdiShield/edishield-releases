@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "versionCode": 2,
+  "notes": "Première version officielle : signature fixe et mise à jour automatique.",
+  "android": {
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.2.0/EdiShield-0.2.0.apk",
+    "sha256": "8a0f65faf960908b5f25c963574467db4b6e692a67002e38bd671a0961a1859e",
+    "nom": "EdiShield-0.2.0.apk"
+  },
+  "windows": {
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.2.0/EdiShield-0.2.0.msi",
+    "sha256": "dabe4513591645204b64e9a7e308a0636e0ef9b2990fda916b4bce6cec46cea7",
+    "nom": "EdiShield-0.2.0.msi"
+  }
+}
