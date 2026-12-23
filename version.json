@@ -1,15 +1,15 @@
 {
-  "version": "0.2.0",
-  "versionCode": 2,
-  "notes": "Première version officielle : signature fixe et mise à jour automatique.",
+  "version": "0.9.0",
+  "versionCode": 11,
+  "notes": "Mises à jour automatiques : EdiShield s'installe et se met à jour toute seule sur Windows et Android.",
   "android": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.2.0/EdiShield-0.2.0.apk",
-    "sha256": "8a0f65faf960908b5f25c963574467db4b6e692a67002e38bd671a0961a1859e",
-    "nom": "EdiShield-0.2.0.apk"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.9.0/EdiShield-0.9.0.apk",
+    "sha256": "ea70801fb9f9d3de3206ff49c85810c712f7bebbeffe4d6869f84fbd2ed4aba5",
+    "nom": "EdiShield-0.9.0.apk"
   },
   "windows": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.2.0/EdiShield-0.2.0.msi",
-    "sha256": "dabe4513591645204b64e9a7e308a0636e0ef9b2990fda916b4bce6cec46cea7",
-    "nom": "EdiShield-0.2.0.msi"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.9.0/EdiShield-0.9.0.msi",
+    "sha256": "538c0b9968a64e925b8b3c59cdabbb9deb86513c4416f00eb76a51695a4fd7da",
+    "nom": "EdiShield-0.9.0.msi"
   }
 }
