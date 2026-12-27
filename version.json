@@ -1,15 +1,15 @@
 {
-  "version": "0.13.0",
-  "versionCode": 13,
-  "notes": "Bouton « Signaler » : prépare le signalement d'un message à Signal Spam, que tu colles et valides toi-même.",
+  "version": "0.14.0",
+  "versionCode": 14,
+  "notes": "Quarantaine : tri de plusieurs messages d'un coup et vidage automatique réglable.",
   "android": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.13.0/EdiShield-0.13.0.apk",
-    "sha256": "2b3052423a030d0d8e911fe95d7f9f956b4e09ab42a8c7088cfffbc59f6c46bd",
-    "nom": "EdiShield-0.13.0.apk"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.14.0/EdiShield-0.14.0.apk",
+    "sha256": "42e11c7fe1dadd33d059050d816268835714dc3c2c3e745e391746bde8b4b9d5",
+    "nom": "EdiShield-0.14.0.apk"
   },
   "windows": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.13.0/EdiShield-0.13.0.msi",
-    "sha256": "9f549a681948d15b7d7f4b0b3994e8144e13354faea85ad496b8c27fc6fd95cb",
-    "nom": "EdiShield-0.13.0.msi"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.14.0/EdiShield-0.14.0.msi",
+    "sha256": "69e94cb54a4f3798b070eb002234e8bcdc3b2878f27cb8ad95b4cedbf2510604",
+    "nom": "EdiShield-0.14.0.msi"
   }
 }
