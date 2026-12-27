@@ -1,7 +1,7 @@
 {
-  "version": "0.10.0",
-  "notes": "Première version qui se met à jour toute seule sur le NAS.",
+  "version": "0.11.0",
+  "notes": "Quarantaine : supprimer un message définitivement. Correction du mode Protection, refusé à tort par certaines messageries.",
   "lanceur_min": 1,
-  "url": "https://github.com/EdiShield/edishield-releases/releases/download/serveur-v0.10.0/EdiShield-serveur-0.10.0.maj",
-  "sha256": "7f62c8c41090d158c173d943cd6eed8acfdde0f0adfa81e736acc7fb4c757006"
+  "url": "https://github.com/EdiShield/edishield-releases/releases/download/serveur-v0.11.0/EdiShield-serveur-0.11.0.maj",
+  "sha256": "981cd8c615bb8acf00d687ec06ef7e223861b1d4a1678b01bfa69082707f19a8"
 }
