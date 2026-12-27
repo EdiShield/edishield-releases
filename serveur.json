@@ -1,0 +1,7 @@
+{
+  "version": "0.10.0",
+  "notes": "Première version qui se met à jour toute seule sur le NAS.",
+  "lanceur_min": 1,
+  "url": "https://github.com/EdiShield/edishield-releases/releases/download/serveur-v0.10.0/EdiShield-serveur-0.10.0.maj",
+  "sha256": "7f62c8c41090d158c173d943cd6eed8acfdde0f0adfa81e736acc7fb4c757006"
+}
