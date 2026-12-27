@@ -1,7 +1,7 @@
 {
-  "version": "0.15.0",
-  "notes": "Double authentification : un code à 6 chiffres en plus du mot de passe, à activer dans Paramètres.",
+  "version": "0.16.0",
+  "notes": "Contacts de confiance automatiques : une personne à qui tu as déjà écrit n'est plus un expéditeur inconnu.",
   "lanceur_min": 1,
-  "url": "https://github.com/EdiShield/edishield-releases/releases/download/serveur-v0.15.0/EdiShield-serveur-0.15.0.maj",
-  "sha256": "fb9d0547cc797e1dcd3de79f550b182cfe7dd81bd789fcd29b9cb3d5673698a9"
+  "url": "https://github.com/EdiShield/edishield-releases/releases/download/serveur-v0.16.0/EdiShield-serveur-0.16.0.maj",
+  "sha256": "8f970d4267390d78cf9883e4db1d02ee5be753a755f6e341ed71b10a9ce8a703"
 }
