@@ -1,7 +1,7 @@
 {
-  "version": "0.14.0",
-  "notes": "Quarantaine : tri de plusieurs messages d'un coup et vidage automatique réglable.",
+  "version": "0.15.0",
+  "notes": "Double authentification : un code à 6 chiffres en plus du mot de passe, à activer dans Paramètres.",
   "lanceur_min": 1,
-  "url": "https://github.com/EdiShield/edishield-releases/releases/download/serveur-v0.14.0/EdiShield-serveur-0.14.0.maj",
-  "sha256": "120a3a4ccd260bd043ddd6d7aaa3d759018cef3444c0a0742c2aacaf4e73e0f4"
+  "url": "https://github.com/EdiShield/edishield-releases/releases/download/serveur-v0.15.0/EdiShield-serveur-0.15.0.maj",
+  "sha256": "fb9d0547cc797e1dcd3de79f550b182cfe7dd81bd789fcd29b9cb3d5673698a9"
 }
