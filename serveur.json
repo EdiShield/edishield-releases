@@ -1,7 +1,7 @@
 {
-  "version": "0.12.0",
-  "notes": "Alerte « faux proche » : signale un message au nom d'un de tes contacts, envoyé depuis une adresse jamais vue.",
+  "version": "0.13.0",
+  "notes": "Bouton « Signaler » : prépare le signalement d'un message à Signal Spam, que tu colles et valides toi-même.",
   "lanceur_min": 1,
-  "url": "https://github.com/EdiShield/edishield-releases/releases/download/serveur-v0.12.0/EdiShield-serveur-0.12.0.maj",
-  "sha256": "0a7f4f8b7dde9bb0cc3157684fc89b485acd298fcbca66872b7c3a0e7cd3ea60"
+  "url": "https://github.com/EdiShield/edishield-releases/releases/download/serveur-v0.13.0/EdiShield-serveur-0.13.0.maj",
+  "sha256": "dbd1284adfb9f596c730560327c61b64c89dd0431016cb06d1377626451ef7aa"
 }
