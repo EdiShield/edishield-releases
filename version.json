@@ -1,15 +1,15 @@
 {
-  "version": "0.11.0",
-  "versionCode": 12,
-  "notes": "Quarantaine : boutons « Remettre dans la boîte » et « Supprimer définitivement ».",
+  "version": "0.13.0",
+  "versionCode": 13,
+  "notes": "Bouton « Signaler » : prépare le signalement d'un message à Signal Spam, que tu colles et valides toi-même.",
   "android": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.11.0/EdiShield-0.11.0.apk",
-    "sha256": "8e44a8d549df8d05e2df80bc54decc3fb4e7b50da5d5f0bd5ac3eece4c8e0a68",
-    "nom": "EdiShield-0.11.0.apk"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.13.0/EdiShield-0.13.0.apk",
+    "sha256": "2b3052423a030d0d8e911fe95d7f9f956b4e09ab42a8c7088cfffbc59f6c46bd",
+    "nom": "EdiShield-0.13.0.apk"
   },
   "windows": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.11.0/EdiShield-0.11.0.msi",
-    "sha256": "11782a80990b8f54e2f456901abb45dc3a214180bce71f0e7f61ea7a68864af1",
-    "nom": "EdiShield-0.11.0.msi"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.13.0/EdiShield-0.13.0.msi",
+    "sha256": "9f549a681948d15b7d7f4b0b3994e8144e13354faea85ad496b8c27fc6fd95cb",
+    "nom": "EdiShield-0.13.0.msi"
   }
 }
