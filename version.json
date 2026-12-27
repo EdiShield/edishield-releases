@@ -1,15 +1,15 @@
 {
-  "version": "0.9.0",
-  "versionCode": 11,
-  "notes": "Mises à jour automatiques : EdiShield s'installe et se met à jour toute seule sur Windows et Android.",
+  "version": "0.11.0",
+  "versionCode": 12,
+  "notes": "Quarantaine : boutons « Remettre dans la boîte » et « Supprimer définitivement ».",
   "android": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.9.0/EdiShield-0.9.0.apk",
-    "sha256": "ea70801fb9f9d3de3206ff49c85810c712f7bebbeffe4d6869f84fbd2ed4aba5",
-    "nom": "EdiShield-0.9.0.apk"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.11.0/EdiShield-0.11.0.apk",
+    "sha256": "8e44a8d549df8d05e2df80bc54decc3fb4e7b50da5d5f0bd5ac3eece4c8e0a68",
+    "nom": "EdiShield-0.11.0.apk"
   },
   "windows": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.9.0/EdiShield-0.9.0.msi",
-    "sha256": "538c0b9968a64e925b8b3c59cdabbb9deb86513c4416f00eb76a51695a4fd7da",
-    "nom": "EdiShield-0.9.0.msi"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.11.0/EdiShield-0.11.0.msi",
+    "sha256": "11782a80990b8f54e2f456901abb45dc3a214180bce71f0e7f61ea7a68864af1",
+    "nom": "EdiShield-0.11.0.msi"
   }
 }
