@@ -1,15 +1,15 @@
 {
-  "version": "0.15.0",
-  "versionCode": 15,
-  "notes": "Double authentification : un code à 6 chiffres en plus du mot de passe, à activer dans Paramètres.",
+  "version": "0.17.0",
+  "versionCode": 17,
+  "notes": "Sécurité de la connexion : alerte à chaque nouvelle connexion, liste des appareils connectés, vérification des mots de passe volés.",
   "android": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.15.0/EdiShield-0.15.0.apk",
-    "sha256": "e8d57ea7c67edae89bfd799ba4c70113b8444dbc7ac2707e41bc7df06af6e120",
-    "nom": "EdiShield-0.15.0.apk"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.17.0/EdiShield-0.17.0.apk",
+    "sha256": "3873e56011c75d4ee941e4cef02a603b57cf9856cc799e8baff98457d5435985",
+    "nom": "EdiShield-0.17.0.apk"
   },
   "windows": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.15.0/EdiShield-0.15.0.msi",
-    "sha256": "27c960509490c1affb919c85fa34c8d48da048214a304d8fcab995e01b2cf061",
-    "nom": "EdiShield-0.15.0.msi"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.17.0/EdiShield-0.17.0.msi",
+    "sha256": "a7e802bf6693786005fe8d848ea1f13ea360e8cd0da3617efe2220d62912ebcc",
+    "nom": "EdiShield-0.17.0.msi"
   }
 }
