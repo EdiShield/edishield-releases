@@ -1,15 +1,15 @@
 {
-  "version": "0.17.0",
-  "versionCode": 17,
-  "notes": "Sécurité de la connexion : alerte à chaque nouvelle connexion, liste des appareils connectés, vérification des mots de passe volés.",
+  "version": "0.18.0",
+  "versionCode": 18,
+  "notes": "Android : ouverture d'EdiShield par empreinte digitale, visage ou code de l'écran, à activer dans Paramètres.",
   "android": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.17.0/EdiShield-0.17.0.apk",
-    "sha256": "3873e56011c75d4ee941e4cef02a603b57cf9856cc799e8baff98457d5435985",
-    "nom": "EdiShield-0.17.0.apk"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.18.0/EdiShield-0.18.0.apk",
+    "sha256": "8c266de2b1669b88337fbf8fa6c309c1c50665ceef43ab5dafbe4d9ce02b5933",
+    "nom": "EdiShield-0.18.0.apk"
   },
   "windows": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.17.0/EdiShield-0.17.0.msi",
-    "sha256": "a7e802bf6693786005fe8d848ea1f13ea360e8cd0da3617efe2220d62912ebcc",
-    "nom": "EdiShield-0.17.0.msi"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.18.0/EdiShield-0.18.0.msi",
+    "sha256": "13b6f1e1af17df9cdd78d89a746b9135bf9d97b06a61a460e60f968f05ccea28",
+    "nom": "EdiShield-0.18.0.msi"
   }
 }
