@@ -1,7 +1,7 @@
 {
-  "version": "0.16.0",
-  "notes": "Contacts de confiance automatiques : une personne à qui tu as déjà écrit n'est plus un expéditeur inconnu.",
+  "version": "0.17.0",
+  "notes": "Alerte à chaque nouvelle connexion et liste des appareils connectés.",
   "lanceur_min": 1,
-  "url": "https://github.com/EdiShield/edishield-releases/releases/download/serveur-v0.16.0/EdiShield-serveur-0.16.0.maj",
-  "sha256": "8f970d4267390d78cf9883e4db1d02ee5be753a755f6e341ed71b10a9ce8a703"
+  "url": "https://github.com/EdiShield/edishield-releases/releases/download/serveur-v0.17.0/EdiShield-serveur-0.17.0.maj",
+  "sha256": "f41a85d707f9f21f85dafffaf7122a6ed83d4d06fc5d93ee442b41100126b479"
 }
