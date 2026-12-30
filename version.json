@@ -1,15 +1,15 @@
 {
-  "version": "0.18.0",
-  "versionCode": 18,
-  "notes": "Android : ouverture d'EdiShield par empreinte digitale, visage ou code de l'écran, à activer dans Paramètres.",
+  "version": "0.18.1",
+  "versionCode": 19,
+  "notes": "Windows : barre de défilement à droite des pages, et défilement au clavier (flèches, Page haut, Page bas, Début, Fin).",
   "android": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.18.0/EdiShield-0.18.0.apk",
-    "sha256": "8c266de2b1669b88337fbf8fa6c309c1c50665ceef43ab5dafbe4d9ce02b5933",
-    "nom": "EdiShield-0.18.0.apk"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.18.1/EdiShield-0.18.1.apk",
+    "sha256": "351016618af8c177ee9fcb147b35e8e03e0c89c5cd48dea19a52bd1cd8523b99",
+    "nom": "EdiShield-0.18.1.apk"
   },
   "windows": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.18.0/EdiShield-0.18.0.msi",
-    "sha256": "13b6f1e1af17df9cdd78d89a746b9135bf9d97b06a61a460e60f968f05ccea28",
-    "nom": "EdiShield-0.18.0.msi"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.18.1/EdiShield-0.18.1.msi",
+    "sha256": "16dfa4c7638a7ba02f654933d583a069c385770691a6fa7e6d5b25b242dae332",
+    "nom": "EdiShield-0.18.1.msi"
   }
 }
