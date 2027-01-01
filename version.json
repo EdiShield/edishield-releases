@@ -1,15 +1,15 @@
 {
-  "version": "0.20.0",
-  "versionCode": 21,
-  "notes": "Surveillance du NAS et de tes domaines : qui écrit en ton nom, noms qui les imitent, expiration, et durée de conservation de l'historique.",
+  "version": "0.21.0",
+  "versionCode": 22,
+  "notes": "Version du NAS affichée dans le menu, avec une alerte s'il prend du retard sur les mises à jour.",
   "android": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.20.0/EdiShield-0.20.0.apk",
-    "sha256": "5031a64326e069a90daa4c709b971645daffd27bb3bce8758000ad974675ede3",
-    "nom": "EdiShield-0.20.0.apk"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.21.0/EdiShield-0.21.0.apk",
+    "sha256": "889a538807dd01c62ae501efae0a0c410fe1d2feeb816b1500e35c5926d9686a",
+    "nom": "EdiShield-0.21.0.apk"
   },
   "windows": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.20.0/EdiShield-0.20.0.msi",
-    "sha256": "83a2e9438e3ac50324308a5fe7a0a62d5298b7857393836f579fb6ad147b3ba3",
-    "nom": "EdiShield-0.20.0.msi"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.21.0/EdiShield-0.21.0.msi",
+    "sha256": "1fad93bcf85c87dd139bf7265577f6d7a28c87c8b3158ed7ac5b54588686c543",
+    "nom": "EdiShield-0.21.0.msi"
   }
 }
