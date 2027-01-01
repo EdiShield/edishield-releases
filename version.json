@@ -1,15 +1,15 @@
 {
-  "version": "0.18.1",
-  "versionCode": 19,
-  "notes": "Windows : barre de défilement à droite des pages, et défilement au clavier (flèches, Page haut, Page bas, Début, Fin).",
+  "version": "0.20.0",
+  "versionCode": 21,
+  "notes": "Surveillance du NAS et de tes domaines : qui écrit en ton nom, noms qui les imitent, expiration, et durée de conservation de l'historique.",
   "android": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.18.1/EdiShield-0.18.1.apk",
-    "sha256": "351016618af8c177ee9fcb147b35e8e03e0c89c5cd48dea19a52bd1cd8523b99",
-    "nom": "EdiShield-0.18.1.apk"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.20.0/EdiShield-0.20.0.apk",
+    "sha256": "5031a64326e069a90daa4c709b971645daffd27bb3bce8758000ad974675ede3",
+    "nom": "EdiShield-0.20.0.apk"
   },
   "windows": {
-    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.18.1/EdiShield-0.18.1.msi",
-    "sha256": "16dfa4c7638a7ba02f654933d583a069c385770691a6fa7e6d5b25b242dae332",
-    "nom": "EdiShield-0.18.1.msi"
+    "url": "https://github.com/EdiShield/edishield-releases/releases/download/appli-v0.20.0/EdiShield-0.20.0.msi",
+    "sha256": "83a2e9438e3ac50324308a5fe7a0a62d5298b7857393836f579fb6ad147b3ba3",
+    "nom": "EdiShield-0.20.0.msi"
   }
 }
