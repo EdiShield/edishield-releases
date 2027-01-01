@@ -1,7 +1,7 @@
 {
-  "version": "0.17.0",
-  "notes": "Alerte à chaque nouvelle connexion et liste des appareils connectés.",
+  "version": "0.20.0",
+  "notes": "Surveillance du NAS et des domaines : mémoire, disque, sauvegardes, base de données, rapports DMARC et noms qui imitent les tiens.",
   "lanceur_min": 1,
-  "url": "https://github.com/EdiShield/edishield-releases/releases/download/serveur-v0.17.0/EdiShield-serveur-0.17.0.maj",
-  "sha256": "f41a85d707f9f21f85dafffaf7122a6ed83d4d06fc5d93ee442b41100126b479"
+  "url": "https://github.com/EdiShield/edishield-releases/releases/download/serveur-v0.20.0/EdiShield-serveur-0.20.0.maj",
+  "sha256": "5687a4615d7bd1946d8d3ea15f5ab1fde2d1b009e95ab78e2b63f14f1b42e290"
 }
